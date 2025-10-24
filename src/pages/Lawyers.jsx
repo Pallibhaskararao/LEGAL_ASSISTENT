@@ -257,18 +257,7 @@ const Lawyers = () => {
           </div>
 
           {/* Specialty Quick Filters */}
-          <div className="specialty-filters">
-            {specialties.map(spec => (
-              <button
-                key={spec.id}
-                className={`specialty-filter ${selectedSpecialty === spec.id ? 'active' : ''}`}
-                onClick={() => setSelectedSpecialty(spec.id)}
-              >
-                <span className="specialty-icon">{spec.icon}</span>
-                {spec.name}
-              </button>
-            ))}
-          </div>
+          
         </motion.div>
 
         {/* Lawyers Grid */}

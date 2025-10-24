@@ -34,24 +34,24 @@ const About = () => {
 
   const faqs = [
     {
-      question: 'What is LegalMate?',
-      answer: 'LegalMate is an AI-driven web app that analyzes and summarizes legal documents, making complex legal language accessible to everyone.'
+      question: '1️⃣ What types of legal documents can I upload?',
+      answer: 'You can upload various legal documents such as agreements, contracts, notices, deeds, affidavits, and court judgments. The system automatically detects the document type, extracts key clauses, and summarizes its important sections for easy understanding.',
     },
     {
-      question: 'Who can use LegalMate?',
-      answer: 'Students, lawyers, researchers, or anyone dealing with contracts or legal judgments can benefit from LegalMate.'
+      question: '2️⃣ Is my uploaded document safe and private?',
+      answer: 'Yes. Your documents are stored securely in an encrypted format within the system. All user accounts and files are linked through secure authentication (bcrypt + JWT), and your data never leaves the local or authorized database.'
     },
     {
-      question: 'Is my data safe?',
-      answer: 'Yes. Documents are processed securely and not shared with third parties. We prioritize your privacy and data security.'
+      question: '3️⃣ What kind of analysis does the AI perform on my document?',
+      answer: 'The AI analyzes uploaded documents for:Key clause extraction (e.g., termination, confidentiality, dispute resolution)Potential risk detection based on missing or unfavorable clausesOptional prediction of future case outcomes (for judgment datasets only)'
     },
     {
-      question: 'Can it handle multiple languages?',
-      answer: 'Currently supports English and Telugu, with plans to expand to more languages in future versions.'
+      question: '4️⃣ Can I use this platform without being a law expert?',
+      answer: 'Absolutely. The platform is designed for students, researchers, and professionals who want to understand legal documents without deep legal expertise. It provides AI-generated summaries, explanations, and risk insights in simple, everyday language.'
     },
     {
-      question: 'Does it replace a lawyer?',
-      answer: 'No — LegalMate assists users in understanding documents; it does not offer legal advice and should not replace professional legal consultation.'
+      question: '5️⃣ What makes this platform different from normal document readers?',
+      answer: 'Unlike a basic reader, this platform uses Natural Language Processing (NLP) and AI to:Understand the legal meaning behind your documentProvide summaries, clause extraction, and risk analysisOffer future predictions for judgment-based documentsAnd recommend lawyers or experts based on document context (optional feature)'
     }
   ];
 

@@ -274,12 +274,12 @@ const Home = ({ agreedToTerms, setAgreedToTerms }) => {
             </div>
             
             <div className="terms-content">
-              <p>Welcome to LegalGuard AI. Please read our terms carefully:</p>
+              <p>Welcome to LegalMate AI. Please read our terms carefully:</p>
               
               <div className="terms-list">
                 <div className="term-item">
                   <CheckCircle size={20} />
-                  <span>This is an AI-powered analysis tool, not legal advice</span>
+                  <span >This is an AI-powered analysis tool, not legal advice</span>
                 </div>
                 <div className="term-item">
                   <CheckCircle size={20} />

@@ -7,9 +7,9 @@
 
   :root {
     /* Colors */
-    --primary: #2563eb;
+    /* --primary: #2563eb;
     --primary-dark: #1d4ed8;
-    --primary-light: #3b82f6;
+    --primary-light: #3b82f6; */
     --secondary: #7c3aed;
     --accent: #06b6d4;
     --success: #10b981;
@@ -28,7 +28,7 @@
     
     /* Gradients */
     --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-    --gradient-hero: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --gradient-hero: linear-gradient(135deg, #745099 0%, #1b1a1d 100%);
     --gradient-card: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
     
     /* Shadows */
@@ -537,7 +537,7 @@
   }
 
   .terms-content p {
-    color: var(--text-secondary);
+    color: var(--text-primary);
     margin-bottom: 24px;
     text-align: center;
   }
@@ -545,6 +545,7 @@
   .terms-list {
     display: flex;
     flex-direction: column;
+    color : black;
     gap: 16px;
     margin-bottom: 32px;
   }

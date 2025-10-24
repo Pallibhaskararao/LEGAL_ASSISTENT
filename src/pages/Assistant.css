@@ -2,7 +2,7 @@
 .assistant-page {
   padding: 100px 0 60px;
   flex: 1;
-  background: linear-gradient(135deg, #c8e0f7 0%, #f1f5f9 100%);
+  background: linear-gradient(135deg, #f7edf7 0%, #c3cfe2 100%);
   min-height: 100vh;
   width: 100%;
 }

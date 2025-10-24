@@ -9,12 +9,18 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// Connect to MongoDB Atlas
+// Connect to Local MongoDB
 mongoose.connect(
-    'mongodb+srv://gowthamkumar2507_db_user:Basha%401607@legalmate.2ifsl1i.mongodb.net/legal_assistant?retryWrites=true&w=majority&appName=LegalMate'
-)
-    .then(() => console.log('✅ MongoDB Atlas connected successfully'))
+    'mongodb://127.0.0.1:27017/legal_assistant')
+    .then(() => console.log('✅ MongoDB connected successfully'))
     .catch(err => console.error('❌ MongoDB connection error:', err));
+
+// // Connect to MongoDB Atlas
+// mongoose.connect(
+//     'mongodb+srv://gowthamkumar2507_db_user:Basha%401607@legalmate.2ifsl1i.mongodb.net/legal_assistant?retryWrites=true&w=majority&appName=LegalMate'
+// )
+//     .then(() => console.log('✅ MongoDB Atlas connected successfully'))
+//     .catch(err => console.error('❌ MongoDB connection error:', err));
 
 // Your schemas, routes, and rest of server code go here...
 

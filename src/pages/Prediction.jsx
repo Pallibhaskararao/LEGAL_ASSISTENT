@@ -18,109 +18,110 @@ const Prediction = () => {
 
   // Sample case studies with enhanced data
   const caseStudies = [
-    {
-      id: 1,
-      title: 'Rental Agreement Dispute',
-      type: 'Property Law',
-      confidence: 78,
-      prediction: 'Favorable',
-      riskLevel: 'Medium',
-      timeline: '3-6 months',
-      estimatedCost: '₹50,000 - ₹1,00,000',
-      summary: 'Strong case with well-documented rental agreement and consistent payment history.',
-      keyFactors: [
-        { factor: 'Document Clarity', score: 85, impact: 'positive', weight: 0.3 },
-        { factor: 'Legal Compliance', score: 65, impact: 'neutral', weight: 0.2 },
-        { factor: 'Precedent Strength', score: 72, impact: 'positive', weight: 0.25 },
-        { factor: 'Evidence Quality', score: 58, impact: 'neutral', weight: 0.25 }
-      ],
-      recommendations: [
-        'Strengthen evidence documentation',
-        'Consult property law specialist',
-        'Prepare for mediation',
-        'Review local tenancy laws'
-      ],
-      similarCases: [
-        { case: 'Sharma vs. Property Corp', similarity: 92, outcome: 'Settlement', year: 2023 },
-        { case: 'Kumar Rental Dispute', similarity: 85, outcome: 'Tenant Win', year: 2022 },
-        { case: 'Metro City Apartments Case', similarity: 78, outcome: 'Settlement', year: 2023 }
-      ],
-      historicalTrends: [
-        { year: 2020, favorable: 65, unfavorable: 35 },
-        { year: 2021, favorable: 68, unfavorable: 32 },
-        { year: 2022, favorable: 72, unfavorable: 28 },
-        { year: 2023, favorable: 75, unfavorable: 25 }
-      ]
-    },
-    {
-      id: 2,
-      title: 'Employment Contract Breach',
-      type: 'Labor Law',
-      confidence: 65,
-      prediction: 'Unfavorable',
-      riskLevel: 'High',
-      timeline: '6-12 months',
-      estimatedCost: '₹1,00,000 - ₹2,50,000',
-      summary: 'Weak contractual terms and insufficient evidence may impact case outcome.',
-      keyFactors: [
-        { factor: 'Contract Terms', score: 45, impact: 'negative', weight: 0.35 },
-        { factor: 'Evidence Strength', score: 35, impact: 'negative', weight: 0.3 },
-        { factor: 'Legal Precedents', score: 68, impact: 'positive', weight: 0.2 },
-        { factor: 'Documentation', score: 52, impact: 'neutral', weight: 0.15 }
-      ],
-      recommendations: [
-        'Gather additional evidence',
-        'Consider out-of-court settlement',
-        'Review termination clauses',
-        'Consult labor law expert'
-      ],
-      similarCases: [
-        { case: 'TechCorp vs. Employee', similarity: 88, outcome: 'Employer Win', year: 2023 },
-        { case: 'Startup Labor Dispute', similarity: 76, outcome: 'Settlement', year: 2022 },
-        { case: 'Corporate Policy Case', similarity: 81, outcome: 'Employer Win', year: 2023 }
-      ],
-      historicalTrends: [
-        { year: 2020, favorable: 42, unfavorable: 58 },
-        { year: 2021, favorable: 45, unfavorable: 55 },
-        { year: 2022, favorable: 48, unfavorable: 52 },
-        { year: 2023, favorable: 52, unfavorable: 48 }
-      ]
-    },
-    {
-      id: 3,
-      title: 'Intellectual Property Infringement',
-      type: 'IP Law',
-      confidence: 82,
-      prediction: 'Favorable',
-      riskLevel: 'Low',
-      timeline: '12-18 months',
-      estimatedCost: '₹2,00,000 - ₹5,00,000',
-      summary: 'Strong IP registration and clear infringement evidence support favorable outcome.',
-      keyFactors: [
-        { factor: 'IP Registration', score: 90, impact: 'positive', weight: 0.4 },
-        { factor: 'Infringement Evidence', score: 78, impact: 'positive', weight: 0.3 },
-        { factor: 'Legal Precedents', score: 85, impact: 'positive', weight: 0.2 },
-        { factor: 'Defense Strength', score: 45, impact: 'neutral', weight: 0.1 }
-      ],
-      recommendations: [
-        'File for immediate injunction',
-        'Document all infringement evidence',
-        'Prepare cease and desist notices',
-        'Consult IP litigation specialist'
-      ],
-      similarCases: [
-        { case: 'Design Patent Case', similarity: 95, outcome: 'Plaintiff Win', year: 2023 },
-        { case: 'Copyright Infringement', similarity: 82, outcome: 'Settlement', year: 2022 },
-        { case: 'Trademark Dispute', similarity: 87, outcome: 'Plaintiff Win', year: 2023 }
-      ],
-      historicalTrends: [
-        { year: 2020, favorable: 58, unfavorable: 42 },
-        { year: 2021, favorable: 62, unfavorable: 38 },
-        { year: 2022, favorable: 68, unfavorable: 32 },
-        { year: 2023, favorable: 72, unfavorable: 28 }
-      ]
-    }
-  ];
+  {
+    id: 4,
+    title: 'Cheque Bounce under NI Act',
+    type: 'Criminal Law',
+    confidence: 84,
+    prediction: 'Favorable',
+    riskLevel: 'Low',
+    timeline: '6-9 months',
+    estimatedCost: '₹40,000 - ₹80,000',
+    summary: 'Complainant produced strong documentary evidence and complied with legal notice requirements under Section 138 of the Negotiable Instruments Act.',
+    keyFactors: [
+      { factor: 'Proof of Transaction', score: 88, impact: 'positive', weight: 0.35 },
+      { factor: 'Legal Notice Compliance', score: 92, impact: 'positive', weight: 0.25 },
+      { factor: 'Cheque Evidence', score: 80, impact: 'positive', weight: 0.25 },
+      { factor: 'Defense Argument Strength', score: 50, impact: 'neutral', weight: 0.15 }
+    ],
+    recommendations: [
+      'Maintain all original financial documents',
+      'Ensure legal notice is served correctly',
+      'Consult a criminal law advocate',
+      'Prepare for cross-examination effectively'
+    ],
+    similarCases: [
+      { case: 'Ramesh vs. Patel Finance', similarity: 90, outcome: 'Complainant Win', year: 2023 },
+      { case: 'State Bank vs. Verma', similarity: 85, outcome: 'Settlement', year: 2022 },
+      { case: 'Raj Traders Case', similarity: 80, outcome: 'Complainant Win', year: 2023 }
+    ],
+    historicalTrends: [
+      { year: 2020, favorable: 70, unfavorable: 30 },
+      { year: 2021, favorable: 73, unfavorable: 27 },
+      { year: 2022, favorable: 78, unfavorable: 22 },
+      { year: 2023, favorable: 82, unfavorable: 18 }
+    ]
+  },
+  {
+    id: 5,
+    title: 'Property Ownership Dispute',
+    type: 'Civil Law',
+    confidence: 70,
+    prediction: 'Unfavorable',
+    riskLevel: 'High',
+    timeline: '12-18 months',
+    estimatedCost: '₹1,50,000 - ₹3,00,000',
+    summary: 'Plaintiff lacked sufficient ownership documents while defendant provided registered sale deeds and mutation records supporting ownership claim.',
+    keyFactors: [
+      { factor: 'Ownership Proof', score: 50, impact: 'negative', weight: 0.4 },
+      { factor: 'Supporting Documents', score: 60, impact: 'neutral', weight: 0.25 },
+      { factor: 'Legal Precedents', score: 65, impact: 'positive', weight: 0.2 },
+      { factor: 'Witness Testimony', score: 45, impact: 'negative', weight: 0.15 }
+    ],
+    recommendations: [
+      'Collect stronger ownership documents',
+      'Cross-check registry records',
+      'Consider alternate dispute resolution',
+      'Seek advice from property litigation experts'
+    ],
+    similarCases: [
+      { case: 'Nair vs. City Estates', similarity: 88, outcome: 'Defendant Win', year: 2023 },
+      { case: 'Gupta vs. Housing Corp', similarity: 82, outcome: 'Settlement', year: 2022 },
+      { case: 'Rao Family Property Case', similarity: 79, outcome: 'Defendant Win', year: 2023 }
+    ],
+    historicalTrends: [
+      { year: 2020, favorable: 55, unfavorable: 45 },
+      { year: 2021, favorable: 58, unfavorable: 42 },
+      { year: 2022, favorable: 60, unfavorable: 40 },
+      { year: 2023, favorable: 62, unfavorable: 38 }
+    ]
+  },
+  {
+    id: 6,
+    title: 'Mutual Divorce and Alimony Settlement',
+    type: 'Family Law',
+    confidence: 88,
+    prediction: 'Favorable',
+    riskLevel: 'Very Low',
+    timeline: '3-6 months',
+    estimatedCost: '₹30,000 - ₹70,000',
+    summary: 'Both parties agreed mutually on divorce terms, child custody, and alimony under Section 13B of the Hindu Marriage Act.',
+    keyFactors: [
+      { factor: 'Mutual Consent', score: 95, impact: 'positive', weight: 0.4 },
+      { factor: 'Financial Settlement Clarity', score: 85, impact: 'positive', weight: 0.3 },
+      { factor: 'Custody Agreement', score: 90, impact: 'positive', weight: 0.2 },
+      { factor: 'Court Compliance', score: 80, impact: 'positive', weight: 0.1 }
+    ],
+    recommendations: [
+      'Ensure mutual consent affidavit is signed',
+      'Submit income and asset details transparently',
+      'Attend both court hearings as scheduled',
+      'Consult family court advocate for mediation process'
+    ],
+    similarCases: [
+      { case: 'Anand vs. Priya', similarity: 94, outcome: 'Mutual Divorce', year: 2023 },
+      { case: 'Ravi vs. Kavitha', similarity: 88, outcome: 'Mutual Divorce', year: 2022 },
+      { case: 'Sinha vs. Meera', similarity: 82, outcome: 'Settlement', year: 2023 }
+    ],
+    historicalTrends: [
+      { year: 2020, favorable: 80, unfavorable: 20 },
+      { year: 2021, favorable: 82, unfavorable: 18 },
+      { year: 2022, favorable: 85, unfavorable: 15 },
+      { year: 2023, favorable: 88, unfavorable: 12 }
+    ]
+  }
+];
+
 
   const handleAnalyzeCase = (caseStudy) => {
     setIsAnalyzing(true);
@@ -206,7 +207,7 @@ const Prediction = () => {
         >
           <br></br> <br></br> < br></br>
           <h1>Legal Judgment Prediction</h1>
-          <p>AI-powered case outcome predictions based on historical data and advanced legal analytics</p>
+          <p>AI-powered case outcome predictions based on historical data and AI analysis</p>
         </motion.div>
 
         {/* Document Upload Section */}
@@ -219,7 +220,7 @@ const Prediction = () => {
           <div className="upload-card">
             <FileText size={48} className="upload-icon" />
             <h3>Upload Legal Documents</h3>
-            <p>Upload case files, contracts, or legal documents for AI analysis</p>
+            <p>Upload Court legal documents Only, Which is used for Prediction</p>
             <div className="upload-zone">
               <input
                 type="file"
@@ -352,13 +353,6 @@ const Prediction = () => {
                     <Search size={16} />
                     Similar Cases
                   </button>
-                  <button 
-                    className={`tab ${activeTab === 'whatif' ? 'active' : ''}`}
-                    onClick={() => setActiveTab('whatif')}
-                  >
-                    <Zap size={16} />
-                    What-If Analysis
-                  </button>
                 </div>
 
                 {/* Prediction Tab */}
@@ -421,41 +415,6 @@ const Prediction = () => {
                       </div>
                     </div>
 
-                    {/* Historical Trends */}
-                    <div className="trends-section">
-                      <h3>Historical Trends</h3>
-                      <div className="trends-chart">
-                        {selectedCase.historicalTrends.map((trend, index) => (
-                          <div key={index} className="trend-bar">
-                            <div className="bar-group">
-                              <div 
-                                className="bar favorable" 
-                                style={{ height: `${trend.favorable}%` }}
-                              >
-                                <span className="bar-label">{trend.favorable}%</span>
-                              </div>
-                              <div 
-                                className="bar unfavorable" 
-                                style={{ height: `${trend.unfavorable}%` }}
-                              >
-                                <span className="bar-label">{trend.unfavorable}%</span>
-                              </div>
-                            </div>
-                            <div className="bar-year">{trend.year}</div>
-                          </div>
-                        ))}
-                      </div>
-                      <div className="trend-legend">
-                        <div className="legend-item">
-                          <div className="legend-color favorable"></div>
-                          <span>Favorable Outcomes</span>
-                        </div>
-                        <div className="legend-item">
-                          <div className="legend-color unfavorable"></div>
-                          <span>Unfavorable Outcomes</span>
-                        </div>
-                      </div>
-                    </div>
                   </div>
                 )}
 

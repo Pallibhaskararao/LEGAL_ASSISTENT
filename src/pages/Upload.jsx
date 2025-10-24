@@ -122,20 +122,6 @@ const UploadPage = ({ setCurrentDocument, agreedToTerms }) => {
     }
   };
 
-  if (!agreedToTerms) {
-    return (
-      <div className="container">
-        <div className="terms-required">
-          <Shield size={64} />
-          <h2>Terms Agreement Required</h2>
-          <p>Please agree to our terms and conditions on the homepage before uploading documents.</p>
-          <Link to="/" className="btn btn-primary">
-            Go to Homepage
-          </Link>
-        </div>
-      </div>
-    );
-  }
 
   return (
     <div className="upload-page">
@@ -275,12 +261,13 @@ const UploadPage = ({ setCurrentDocument, agreedToTerms }) => {
             <h4>Supported Document Types</h4>
             <div className="types-grid">
               {[
-                'Rental Agreements',
-                'Employment Contracts',
-                'NDAs',
+                'Employment Agreement',
+                'Non-Disclosure Agreement',
+                'Rental Agreement',
+                'Service Agreement',
                 'Legal Notices',
-                'Case Files',
-                'Compliance Docs'
+                'Court Judgment',
+                'Court Judgment'
               ].map((type, index) => (
                 <div key={index} className="type-card">
                   <FileText size={20} />
@@ -299,7 +286,7 @@ const UploadPage = ({ setCurrentDocument, agreedToTerms }) => {
           >
             <div className="security-item">
               <Lock size={20} />
-              <span>Bank-level encryption</span>
+              <span>Bcrypt encryption</span>
             </div>
             <div className="security-item">
               <Shield size={20} />

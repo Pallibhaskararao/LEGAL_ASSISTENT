@@ -39,10 +39,10 @@ const Navigation = () => {
 
   // Navigation items for logged-out users
   const guestNavItems = [
-    { path: '/', label: 'Home', icon: Scale },
-    { path: '/prediction', label: 'Prediction', icon: TrendingUp },
-    { path: '/assistant', label: 'Assistant', icon: MessageCircle },
-    { path: '/lawyers', label: 'Lawyers', icon: Users },
+    // { path: '/', label: 'Home', icon: Scale },
+    // { path: '/prediction', label: 'Prediction', icon: TrendingUp },
+    // { path: '/assistant', label: 'Assistant', icon: MessageCircle },
+    // { path: '/lawyers', label: 'Lawyers', icon: Users },
     { path: '/about', label: 'About', icon: Info },
     { path: '/contact', label: 'Contact', icon: Phone }
   ];
